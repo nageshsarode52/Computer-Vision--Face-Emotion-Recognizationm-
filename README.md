@@ -54,10 +54,6 @@ The model achieves steady convergence over 20 epochs.
 * **Loss Function**: Sparse Categorical Crossentropy
 * **Optimizer**: Adam
 
-## 👤 Author
+##  Author
 
 **Nagesh Sarode**
-
-* GitHub: [@nageshsarode52](https://github.com/nageshsarode52)
-
-Would you like me to add a section on how to improve the model accuracy using Transfer Learning?
